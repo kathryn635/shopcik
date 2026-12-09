@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script> 
+        console.log(`1.head:${document.readState}),
+        ${document.getElementById("list")}`);
+    </script>
+    <script src="event.js"></script>
+</head>
+<body>
+    <div id = "list"></div>
+    <script>
+       console.log(
+        `3. end body: ${document.readyState}, ${document.getElementById("list")}`,
+      );
+
+      document.addEventListener("DOMContentLoaded", () => {
+        console.log(
+          `4. DOMContentLoaded: ${document.readyState}, ${document.getElementById("list")}`,
+        );
+      });
+
+      window.addEventListener("load", () => {
+        console.log(
+          `5. window load: ${document.readyState}, ${document.getElementById("list")}`,
+        );
+      });
+    </script>
+    
+</body>
+</html>
